@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Update Sitemap URL once the final custom production domain is configured.

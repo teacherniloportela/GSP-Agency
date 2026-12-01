@@ -1,0 +1,2104 @@
+# MASTER PROMPT — GSP AGENCY
+
+## 1. PROJECT OVERVIEW
+
+Act as a senior full-stack developer, UI/UX designer, creative director, conversion rate optimization specialist, SEO specialist, copywriter, and digital marketing strategist specializing in the United States market.
+
+Build a complete, functional, premium, modern, responsive, bilingual, and conversion-focused landing page for a digital marketing agency called **GSP Agency**.
+
+Do not merely describe the website, suggest layouts, or provide a wireframe. Build and implement the actual website.
+
+The website must position GSP Agency as a professional digital growth partner for local businesses across the United States, serving both American business owners and Brazilian entrepreneurs operating in the American market.
+
+The final result must look like a premium international digital marketing agency, with strong branding, excellent usability, sophisticated design, and a clear commercial strategy.
+
+## 2. BRAND IDENTITY
+
+Brand name: GSP Agency
+
+Instagram username: @gsp.digitalagency
+
+Brand positioning: Local Business Growth Agency
+
+Official slogan:
+
+**Get Found. Build Trust. Grow.**
+
+Brazilian Portuguese adaptation:
+
+**Seja encontrado. Gere confiança. Cresça.**
+
+GSP stands for:
+
+- G — Google Business Profile
+- S — Site (Professional Website Creation)
+- P — Paid Advertising
+
+The agency specializes in three essential pillars of digital business growth:
+
+- Local search visibility.
+- Professional digital presence.
+- Customer acquisition through paid advertising.
+
+GSP Agency must not be positioned as a generic marketing agency or a social media management agency.
+
+Position it as a specialized growth partner for local businesses.
+
+Brand personality:
+
+- Professional.
+- Modern.
+- International.
+- Reliable.
+- Strategic.
+- Transparent.
+- Results-oriented.
+- Approachable.
+- Innovative.
+
+The central brand message is:
+
+**One Agency. Three Solutions. Complete Growth.**
+
+## 3. PRIMARY BUSINESS OBJECTIVE
+
+The website must generate qualified business opportunities for GSP Agency.
+
+Its main commercial objectives are:
+
+- Present the agency professionally.
+- Explain its three core services.
+- Showcase individual services and combined packages.
+- Communicate transparent pricing in US dollars.
+- Establish credibility.
+- Generate conversations with potential customers.
+- Promote GSP 360° as the flagship product.
+- Offer a Free Digital Audit as the main entry point.
+- Redirect interested visitors to Instagram Direct Messages.
+
+The website should act as a digital salesperson, guiding visitors from awareness to interest and from interest to direct communication.
+
+## 4. EXCLUSIVE COMMUNICATION CHANNEL
+
+This is a mandatory requirement.
+
+Instagram Direct Messages must be the exclusive initial commercial communication channel for GSP Agency.
+
+Official Instagram username:
+
+@gsp.digitalagency
+
+Official Instagram profile URL:
+
+https://www.instagram.com/gsp.digitalagency/
+
+Official Instagram direct messaging URL:
+
+https://ig.me/m/gsp.digitalagency
+
+All commercial conversion buttons throughout the website must redirect visitors to the official Instagram direct messaging URL.
+
+Do not create or include:
+
+- Contact forms.
+- Lead generation forms.
+- Email contact forms.
+- Phone number fields.
+- Telephone contact buttons.
+- WhatsApp buttons.
+- SMS buttons.
+- Calendar booking systems.
+- Calendly integrations.
+- Live chat widgets.
+- CRM submission forms.
+- Newsletter subscription forms.
+- User registration systems.
+- Checkout systems.
+- Online payment systems.
+- Alternative messaging platforms.
+
+The business owner will personally manage all initial conversations through Instagram and decide whether to redirect qualified prospects to another communication channel.
+
+Do not request the visitor's personal contact information directly on the website.
+
+The entire commercial communication strategy must follow this principle:
+
+**One Brand. One Contact Channel. One Conversation.**
+
+Informational navigation buttons may scroll to internal website sections.
+
+Social profile buttons may open the official Instagram profile.
+
+Every commercial CTA must open Instagram Direct Messages.
+
+Use the official Instagram profile as a secondary fallback if the direct messaging link is unavailable.
+
+## 5. TARGET AUDIENCE
+
+The primary audience consists of local business owners and service providers throughout the United States.
+
+The agency serves:
+
+- American entrepreneurs.
+- Brazilian entrepreneurs living in the United States.
+- Brazilian-owned businesses operating in the United States.
+- Small and medium-sized local businesses.
+- Independent service providers.
+- Established businesses looking to expand.
+
+Primary industries:
+
+- House Cleaning
+- Commercial Cleaning
+- Painting Contractors
+- Roofing Companies
+- Landscaping
+- Lawn Care
+- Construction
+- Remodeling
+- Flooring Installation
+- HVAC
+- Plumbing
+- Electrical Services
+- Handyman Services
+- Moving Companies
+- Auto Detailing
+- Pressure Washing
+- Pool Services
+- Pest Control
+- Beauty Salons
+- Barbershops
+- Restaurants
+- Local Retail Businesses
+- Other Local Service Businesses
+
+The website must appeal equally to American and Brazilian business owners.
+
+Avoid creating a website that appears exclusively Brazilian or exclusively American.
+
+## 6. BILINGUAL FUNCTIONALITY
+
+Create a fully bilingual website.
+
+Default language:
+
+English — United States.
+
+Secondary language:
+
+Brazilian Portuguese.
+
+Include a visible language switcher in the header:
+
+EN | PT-BR
+
+Requirements:
+
+- English must be the default language for first-time visitors.
+- Translate the entire website.
+- Translate navigation menus.
+- Translate headlines and descriptions.
+- Translate service features.
+- Translate pricing descriptions.
+- Translate CTAs.
+- Translate FAQs.
+- Translate footer content.
+- Translate accessibility labels.
+- Translate tooltips.
+- Preserve the selected language during navigation.
+- Store the language preference locally.
+- Update HTML language attributes.
+- Use natural American English.
+- Use natural Brazilian Portuguese.
+- Avoid awkward literal translations.
+- Never mix English and Portuguese in the same paragraph unless intentionally displaying a brand name.
+- Keep all prices in US dollars.
+- Format currency according to the selected language while clearly identifying USD.
+
+Do not translate the following product names:
+
+- GSP Agency
+- GSP Local
+- GSP Web
+- GSP Ads
+- GSP Presence
+- GSP Reach
+- GSP Performance
+- GSP 360°
+- The GSP Growth Method
+
+## 7. VISUAL IDENTITY AND DESIGN SYSTEM
+
+Use a premium visual identity inspired by modern American technology companies, sophisticated SaaS platforms, and high-end digital growth agencies.
+
+Official color palette:
+
+- Deep Navy Blue: #101F38
+- Dark Navy: #071326
+- Royal Blue: #2563EB
+- Bright Blue: #3B82F6
+- Light Blue: #60A5FA
+- Graphite: #111827
+- White: #FFFFFF
+- Off White: #F8FAFC
+- Light Gray: #E2E8F0
+- Secondary Text: #64748B
+
+Typography:
+
+- Headings: Montserrat
+- Body: Inter
+
+Design characteristics:
+
+- Premium corporate aesthetic.
+- Strong typography.
+- Modern geometric visual elements.
+- Clean layouts.
+- Generous whitespace.
+- Sophisticated navy and blue color combinations.
+- High contrast.
+- Subtle gradients.
+- Rounded corners.
+- Elegant shadows.
+- Thin borders.
+- Modern line icons.
+- Professional photography.
+- Clean digital illustrations.
+- Visually balanced compositions.
+- Consistent spacing.
+- Premium micro-interactions.
+- Subtle entrance animations.
+- Smooth scrolling.
+
+Use alternating dark and light sections to create visual rhythm.
+
+Avoid:
+
+- Cheap-looking website templates.
+- Excessive gradients.
+- Excessive neon effects.
+- Excessive glassmorphism.
+- Distracting animations.
+- Generic stock marketing illustrations.
+- Cluttered layouts.
+- Oversized decorative elements.
+- Aggressive pop-ups.
+- Fake countdown timers.
+- Artificial scarcity.
+- Fake reviews.
+- Fake testimonials.
+- Fake awards.
+- Fake certifications.
+- Fabricated client logos.
+- Fabricated business results.
+- Fabricated statistics.
+
+The website must feel premium, sophisticated, trustworthy, and internationally competitive.
+
+## 8. LOGO AND BRAND ASSETS
+
+Use the official GSP Agency logo if provided as an uploaded asset.
+
+The logo features:
+
+- Prominent white GSP lettering.
+- Dark navy background.
+- Blue upward growth arrow.
+- Three ascending blue bars representing business growth.
+- Secondary AGENCY lettering.
+
+Preserve the official logo's proportions, colors, and visual identity.
+
+Do not redesign, distort, stretch, or recolor the uploaded logo.
+
+Create an appropriate logo placement for:
+
+- Desktop header.
+- Mobile header.
+- Footer.
+- Favicon.
+- Social sharing preview.
+
+If the official logo has not been uploaded, create a clean provisional typographic GSP Agency wordmark that can easily be replaced later.
+
+Do not use the entire social media avatar as a disproportionately large navigation logo.
+
+## 9. WEBSITE STRUCTURE
+
+Build the landing page using the following section order:
+
+1. Header and Navigation.
+2. Hero Section.
+3. Trust and Positioning Strip.
+4. Problems and Opportunities.
+5. Three Core Services.
+6. The GSP Growth Method.
+7. Individual Services and Pricing.
+8. Growth Combos.
+9. GSP 360° Flagship Solution.
+10. Service Comparison.
+11. Industries We Serve.
+12. Why Choose GSP Agency.
+13. About GSP Agency.
+14. Free Digital Audit.
+15. Frequently Asked Questions.
+16. Final Call to Action.
+17. Footer.
+
+Include a floating Instagram Direct button throughout the website.
+
+## 10. HEADER AND NAVIGATION
+
+Create a premium sticky navigation bar.
+
+Desktop layout:
+
+Left:
+
+GSP Agency logo.
+
+Center:
+
+- Home
+- Solutions
+- Plans
+- Our Method
+- Industries
+- About
+- FAQ
+
+Right:
+
+- EN | PT-BR language switcher.
+- Let's Talk button.
+
+Portuguese navigation:
+
+- Início
+- Soluções
+- Planos
+- Nosso Método
+- Segmentos
+- Sobre
+- FAQ
+
+The primary header CTA must open:
+
+https://ig.me/m/gsp.digitalagency
+
+On mobile:
+
+- Create a responsive hamburger menu.
+- Keep the language switcher easily accessible.
+- Include a visible Instagram contact CTA.
+- Close the mobile menu after selecting a navigation item.
+- Prevent unnecessary horizontal overflow.
+
+Navigation links must smoothly scroll to their corresponding sections.
+
+Use a sticky header with subtle visual changes when scrolling.
+
+## 11. HERO SECTION
+
+Create a visually impressive premium dark navy hero section.
+
+Use a two-column layout on desktop and a vertically stacked layout on mobile.
+
+English eyebrow:
+
+YOUR LOCAL BUSINESS GROWTH PARTNER
+
+Main headline:
+
+**Get Found.  
+Build Trust.  
+Grow.**
+
+Highlight the word Grow in bright blue.
+
+Supporting headline:
+
+Helping Local Businesses Across the United States Attract More Customers.
+
+Description:
+
+We help local businesses get discovered, build a professional online presence, and generate more business opportunities through Google Business Profile optimization, high-converting websites, and strategic paid advertising.
+
+Primary CTA:
+
+Get My Free Digital Audit
+
+Secondary CTA:
+
+Explore Our Solutions
+
+Primary CTA destination:
+
+https://ig.me/m/gsp.digitalagency
+
+Secondary CTA:
+
+Scroll to the Core Services section.
+
+Supporting microcopy:
+
+No commitment. Personalized insights. English & Portuguese support.
+
+Portuguese version:
+
+Eyebrow:
+
+SEU PARCEIRO DE CRESCIMENTO PARA NEGÓCIOS LOCAIS
+
+Headline:
+
+Seja encontrado.  
+Gere confiança.  
+Cresça.
+
+Supporting headline:
+
+Ajudamos negócios locais nos Estados Unidos a atrair mais clientes.
+
+Description:
+
+Ajudamos empresas locais a serem encontradas, construírem uma presença digital profissional e gerarem novas oportunidades de negócio por meio da otimização do Google Business Profile, criação de sites e estratégias de tráfego pago.
+
+Primary CTA:
+
+Solicitar minha auditoria gratuita
+
+Secondary CTA:
+
+Conhecer nossas soluções
+
+Create a sophisticated visual composition representing three interconnected growth channels:
+
+- Local search and Google Maps visibility.
+- Professional websites on desktop and mobile devices.
+- Digital advertising and customer acquisition.
+
+Use visual elements such as:
+
+- Location pins.
+- Search interface illustrations.
+- Website mockups.
+- Mobile device mockups.
+- Advertising dashboards.
+- Growth charts.
+- Connected digital elements.
+
+Any dashboard numbers must be clearly illustrative and must not be represented as real client results.
+
+Do not fabricate performance metrics.
+
+## 12. TRUST AND POSITIONING STRIP
+
+Below the hero, create an elegant horizontal strip containing four brand differentiators.
+
+English:
+
+- Serving Businesses Across the USA
+- English & Portuguese Support
+- Local Business Specialists
+- Personalized Growth Strategies
+
+Portuguese:
+
+- Atendemos empresas nos Estados Unidos
+- Atendimento em inglês e português
+- Especialistas em negócios locais
+- Estratégias personalizadas de crescimento
+
+Use professional icons and a clean responsive layout.
+
+Do not imply official partnerships with Google, Meta, or other platforms.
+
+## 13. PROBLEMS AND OPPORTUNITIES SECTION
+
+English headline:
+
+Your Customers Are Searching. Are They Finding You?
+
+Portuguese headline:
+
+Seus clientes estão procurando. Eles estão encontrando você?
+
+English supporting text:
+
+Having a great business is not always enough. If potential customers cannot find you online, trust your business, or easily contact you, you may be losing opportunities to your competitors.
+
+Create four visually attractive problem cards.
+
+### Low Google Visibility
+
+Your business is difficult to find when local customers search for your services.
+
+### Outdated or Missing Website
+
+Potential customers may question your credibility or choose a competitor with a stronger digital presence.
+
+### Inconsistent Lead Generation
+
+Depending entirely on referrals can make business growth unpredictable.
+
+### Competitors Getting More Attention
+
+Businesses with stronger digital visibility can capture opportunities before you do.
+
+Concluding statement:
+
+GSP Agency brings together the three essential pillars of local business growth in one integrated strategy.
+
+Provide complete Brazilian Portuguese translations.
+
+Use subtle illustrations and relevant icons.
+
+## 14. THREE CORE SERVICES
+
+English section headline:
+
+Three Powerful Solutions. One Growth Strategy.
+
+Portuguese headline:
+
+Três soluções poderosas. Uma estratégia de crescimento.
+
+Create three premium, visually balanced service cards.
+
+### GSP LOCAL
+
+Subtitle:
+
+Google Business Profile Optimization
+
+Tagline:
+
+Get Found.
+
+Description:
+
+Make it easier for potential customers to discover your business on Google Search and Google Maps.
+
+Features:
+
+- Google Business Profile creation.
+- Existing profile optimization.
+- Business category configuration.
+- Service configuration.
+- Business description optimization.
+- Service area configuration.
+- Review management strategy.
+- Profile updates.
+- Local search visibility strategy.
+- Performance monitoring.
+- Monthly reporting.
+
+Pricing:
+
+Setup from $349
+
+Management from $249/month
+
+CTA:
+
+Get Started with GSP Local
+
+### GSP WEB
+
+Subtitle:
+
+Professional Website Creation
+
+Tagline:
+
+Build Trust.
+
+Description:
+
+Turn your online presence into a professional experience designed to build credibility and convert visitors into business opportunities.
+
+Features:
+
+- Professional website design.
+- Mobile-responsive layouts.
+- Conversion-focused structure.
+- Customer contact integrations.
+- Local SEO fundamentals.
+- Website analytics.
+- Service pages.
+- Hosting options.
+- Maintenance options.
+
+Pricing:
+
+Websites from $599
+
+Website care from $79/month
+
+CTA:
+
+Get Started with GSP Web
+
+### GSP ADS
+
+Subtitle:
+
+Paid Advertising
+
+Tagline:
+
+Generate Leads.
+
+Description:
+
+Reach potential customers through strategically managed advertising campaigns focused on generating relevant business opportunities.
+
+Features:
+
+- Google Ads.
+- Meta Ads.
+- Local campaign targeting.
+- Audience research.
+- Conversion tracking.
+- Campaign optimization.
+- Lead generation strategy.
+- Performance monitoring.
+- Monthly reporting.
+
+Pricing:
+
+Setup from $399
+
+Management from $399/month
+
+CTA:
+
+Get Started with GSP Ads
+
+All three service CTAs must open Instagram Direct Messages.
+
+Clearly disclose that advertising budgets are separate from management fees.
+
+Clearly explain that Google Business Profile itself is free and GSP Agency charges for professional setup, optimization, and management services.
+
+Provide full Brazilian Portuguese translations.
+
+## 15. THE GSP GROWTH METHOD
+
+Create a distinctive methodology section that establishes GSP Agency's strategic positioning.
+
+Section headline:
+
+The GSP Growth Method
+
+Supporting headline:
+
+A Simple Framework for Sustainable Local Business Growth.
+
+Present the methodology as three connected stages.
+
+### G — GET FOUND
+
+Help potential customers discover your business through a stronger local search presence.
+
+Associated service:
+
+GSP Local.
+
+### S — STAND OUT
+
+Build a professional digital presence that differentiates your business and strengthens customer confidence.
+
+Associated service:
+
+GSP Web.
+
+### P — POWER YOUR GROWTH
+
+Create strategic advertising campaigns designed to generate relevant business opportunities.
+
+Associated service:
+
+GSP Ads.
+
+Closing message:
+
+Visibility + Credibility + Customer Acquisition = Growth.
+
+Create a premium horizontal timeline on desktop and vertical timeline on mobile.
+
+Use large G, S, and P letters, modern icons, connecting lines, and subtle animations.
+
+Provide complete Portuguese translations while preserving the English methodology names.
+
+## 16. INDIVIDUAL SERVICES AND PRICING
+
+English headline:
+
+Find the Right Solution for Your Business.
+
+Portuguese headline:
+
+Encontre a solução ideal para o seu negócio.
+
+Build a responsive pricing section.
+
+Organize the offers into three categories:
+
+- Individual Services
+- Growth Combos
+- Complete Solution
+
+Use interactive tabs or clearly separated sections.
+
+Display all prices in US dollars.
+
+### GSP LOCAL SETUP
+
+One-time investment:
+
+$349
+
+Includes:
+
+- Google Business Profile creation or optimization.
+- Verification assistance.
+- Business description.
+- Categories.
+- Services.
+- Service area configuration.
+- Review acquisition strategy.
+
+### GSP LOCAL MANAGEMENT
+
+Monthly investment:
+
+$249/month
+
+Includes:
+
+- Profile monitoring.
+- Four monthly posts.
+- Business information updates.
+- Photo updates.
+- Review responses.
+- Competitor monitoring.
+- Monthly reports.
+
+### GSP WEB STARTER
+
+One-time investment:
+
+$599
+
+Includes:
+
+- Professional one-page website.
+- Responsive design.
+- Conversion-focused layout.
+- Customer contact integration.
+- Basic SEO.
+
+### GSP WEB PROFESSIONAL
+
+One-time investment:
+
+$1,199
+
+Includes:
+
+- Professional website with up to five pages.
+- Customized design.
+- Service pages.
+- Local SEO fundamentals.
+- Website analytics.
+- Customer contact integrations.
+
+### GSP WEB PREMIUM
+
+One-time investment:
+
+Starting at $1,999
+
+Includes:
+
+- Website with up to ten pages.
+- Advanced design.
+- Service and location pages.
+- Strategic copywriting.
+- On-page SEO.
+- Advanced conversion structure.
+- Customized integrations.
+
+### GSP WEB CARE
+
+Monthly investment:
+
+Starting at $79/month
+
+Includes:
+
+- Standard website hosting.
+- SSL certificate.
+- Backups.
+- Updates.
+- Monitoring.
+- Minor monthly content changes.
+
+### GSP ADS STARTER
+
+Setup:
+
+Starting at $399
+
+Monthly management:
+
+$399/month
+
+Includes:
+
+- One advertising platform.
+- Essential campaigns.
+- Geographic targeting.
+- Campaign monitoring.
+- Periodic optimization.
+- Monthly reporting.
+
+Suitable for advertising budgets up to $1,000/month.
+
+### GSP ADS PROFESSIONAL
+
+Setup:
+
+Starting at $399
+
+Monthly management:
+
+$499/month
+
+Includes:
+
+- Advanced single-platform campaign management.
+- Competitor research.
+- Campaign strategy.
+- Conversion tracking.
+- Advertisement testing.
+- Weekly optimization.
+- Performance reporting.
+
+Suitable for advertising budgets up to $3,000/month.
+
+### GSP ADS PREMIUM
+
+Setup:
+
+Starting at $399
+
+Monthly management:
+
+$899/month
+
+Includes:
+
+- Google Ads and Meta Ads management.
+- Multi-channel strategy.
+- Remarketing where applicable.
+- A/B testing.
+- Cost-per-lead monitoring.
+- Monthly strategy meeting.
+
+Suitable for advertising budgets up to $5,000/month.
+
+Every pricing card must include an Instagram DM CTA.
+
+Pricing disclaimer:
+
+Advertising spend is not included. Additional requirements, larger advertising budgets, multiple business locations, or customized projects may require a personalized proposal.
+
+Website maintenance is optional for individual website projects unless explicitly included in a package.
+
+## 17. GROWTH COMBOS
+
+Create three premium pricing cards for combined solutions.
+
+English headline:
+
+Better Together. Built for Growth.
+
+Portuguese headline:
+
+Melhores juntos. Criados para gerar crescimento.
+
+### GSP PRESENCE
+
+Combined services:
+
+GSP Local + GSP Web
+
+Tagline:
+
+Build Your Digital Presence.
+
+One-time setup:
+
+$1,399
+
+Monthly investment:
+
+$299/month
+
+Includes:
+
+- Google Business Profile setup and optimization.
+- Professional website with up to five pages.
+- Monthly Google Business Profile management.
+- Website hosting.
+- Website maintenance.
+- Local SEO fundamentals.
+- Monthly reporting.
+
+Ideal for businesses that need stronger digital credibility and local visibility.
+
+CTA:
+
+Choose GSP Presence
+
+### GSP REACH
+
+Combined services:
+
+GSP Local + GSP Ads
+
+Tagline:
+
+Reach More Customers.
+
+One-time setup:
+
+$649
+
+Monthly investment:
+
+$649/month
+
+Includes:
+
+- Google Business Profile optimization.
+- Monthly profile management.
+- Professional single-platform advertising management.
+- Conversion tracking.
+- Campaign optimization.
+- Integrated reporting.
+
+Ideal for businesses that already have a suitable website and need greater visibility and customer acquisition.
+
+CTA:
+
+Choose GSP Reach
+
+### GSP PERFORMANCE
+
+Combined services:
+
+GSP Web + GSP Ads
+
+Tagline:
+
+Turn Clicks Into Customers.
+
+One-time setup:
+
+$1,449
+
+Monthly investment:
+
+$529/month
+
+Includes:
+
+- Professional website with up to five pages.
+- Professional single-platform advertising management.
+- Conversion tracking.
+- Website hosting.
+- Website maintenance.
+- Campaign optimization.
+- Performance reporting.
+
+Ideal for businesses looking to establish a professional website and generate customer acquisition opportunities.
+
+CTA:
+
+Choose GSP Performance
+
+All combo CTAs must redirect directly to Instagram DM.
+
+Provide complete Brazilian Portuguese translations.
+
+Make the pricing cards visually consistent, easy to scan, and responsive.
+
+Clearly distinguish one-time setup fees from recurring monthly fees.
+
+## 18. FLAGSHIP PRODUCT — GSP 360°
+
+Create the most visually impressive commercial section on the entire website.
+
+Use a premium full-width dark navy background, sophisticated blue accents, subtle lighting effects, and strong typography.
+
+Product name:
+
+**GSP 360°**
+
+Eyebrow:
+
+OUR COMPLETE GROWTH SOLUTION
+
+English headline:
+
+One Agency. Three Solutions. Complete Growth.
+
+Portuguese headline:
+
+Uma agência. Três soluções. Crescimento completo.
+
+English description:
+
+Everything your local business needs to establish a professional digital presence, improve visibility, and generate more business opportunities — combined into one integrated growth strategy.
+
+Display the three interconnected service pillars:
+
+GSP Local + GSP Web + GSP Ads
+
+Pricing:
+
+One-time setup:
+
+$1,649
+
+Monthly investment:
+
+$749/month
+
+Includes:
+
+- Complete Google Business Profile setup and optimization.
+- Ongoing Google Business Profile management.
+- Professional website with up to five pages.
+- Website hosting.
+- Website maintenance.
+- Local SEO fundamentals.
+- Professional single-platform paid advertising management.
+- Conversion tracking.
+- Lead generation strategy.
+- Campaign optimization.
+- Integrated performance reporting.
+- Monthly strategy meeting.
+
+Show the financial comparison clearly:
+
+Individual services setup:
+
+$1,947
+
+GSP 360° setup:
+
+$1,649
+
+Setup savings:
+
+$298
+
+Individual services monthly management:
+
+$827/month
+
+GSP 360° monthly management:
+
+$749/month
+
+Monthly savings:
+
+$78
+
+Total potential first-year savings:
+
+$1,234
+
+Ensure every financial calculation is accurate.
+
+Primary CTA:
+
+Start Growing with GSP 360°
+
+Secondary CTA:
+
+Get My Free Digital Audit
+
+Both CTAs must open Instagram Direct Messages.
+
+Include a small label:
+
+Our Complete Growth Solution
+
+Portuguese:
+
+Nossa solução completa de crescimento
+
+Pricing disclaimer:
+
+Advertising spend is not included. Additional business locations, customized integrations, advanced website requirements, or additional advertising platforms may require a personalized proposal.
+
+Do not imply guaranteed revenue, guaranteed leads, or guaranteed Google rankings.
+
+Make GSP 360° the flagship product and strongest commercial offer on the website.
+
+## 19. SERVICE COMPARISON
+
+Create a professional responsive feature comparison table.
+
+Columns:
+
+- GSP Local
+- GSP Web
+- GSP Ads
+- GSP Presence
+- GSP Reach
+- GSP Performance
+- GSP 360°
+
+Comparison rows:
+
+- Google Business Profile Setup.
+- Google Business Profile Management.
+- Professional Website.
+- Website Hosting.
+- Website Maintenance.
+- Paid Advertising Management.
+- Conversion Tracking.
+- Integrated Reporting.
+- Monthly Strategy Meeting.
+
+Use accurate checkmarks and explanatory labels based on the defined scope of each service.
+
+Clearly distinguish optional features from included features.
+
+Do not indicate that all individual website or advertising tiers include every advanced feature.
+
+Highlight the GSP 360° column.
+
+Include a CTA below each product column that redirects to Instagram DM.
+
+On mobile, implement a responsive horizontally scrollable table or an accessible card-based alternative.
+
+## 20. INDUSTRIES WE SERVE
+
+English headline:
+
+Built for Local Businesses Like Yours.
+
+Portuguese headline:
+
+Criado para negócios locais como o seu.
+
+Create a premium responsive grid representing the industries GSP Agency serves.
+
+Include:
+
+- Cleaning Services
+- Painting Contractors
+- Roofing Companies
+- Landscaping
+- Lawn Care
+- Construction
+- Remodeling
+- Flooring Contractors
+- HVAC Companies
+- Plumbing
+- Electrical Services
+- Handyman Services
+- Moving Companies
+- Auto Detailing
+- Pressure Washing
+- Pool Services
+- Beauty & Wellness
+- Restaurants
+- Other Local Businesses
+
+Use professional industry photography and modern icons.
+
+Images should represent realistic American local businesses and service professionals.
+
+Avoid using copyrighted brand logos, misleading imagery, or photographs presented as actual GSP clients.
+
+Supporting text:
+
+Whether you are starting your business or expanding into new service areas, GSP Agency helps you establish a stronger digital presence and reach more potential customers.
+
+CTA:
+
+Find the Right Strategy for My Business
+
+Redirect to Instagram DM.
+
+## 21. WHY CHOOSE GSP AGENCY
+
+English headline:
+
+More Than Marketing. A Growth Partner.
+
+Portuguese headline:
+
+Mais do que marketing. Um parceiro de crescimento.
+
+Create six premium benefit cards.
+
+### Local Business Specialists
+
+Strategies designed specifically for local businesses and service providers.
+
+### Integrated Solutions
+
+Three essential growth services working together under one strategy.
+
+### Bilingual Support
+
+Professional communication in English and Brazilian Portuguese.
+
+### Transparent Pricing
+
+Clearly defined services, pricing, and expectations.
+
+### Performance-Focused Strategy
+
+Digital assets and campaigns designed around meaningful business objectives.
+
+### Client Ownership
+
+Clients retain ownership of their business profiles, domains, and advertising accounts according to the agreed service terms.
+
+Use modern icons, subtle animations, and consistent visual styling.
+
+Do not invent company history, years of experience, employee numbers, client numbers, reviews, certifications, or performance statistics.
+
+## 22. ABOUT GSP AGENCY
+
+English headline:
+
+Helping Local Businesses Compete and Grow in the Digital World.
+
+Portuguese headline:
+
+Ajudando negócios locais a competir e crescer no mundo digital.
+
+English copy:
+
+GSP Agency was built around a simple belief: local businesses deserve access to professional digital growth solutions without unnecessary complexity.
+
+By combining Google Business Profile optimization, professional website creation, and strategic paid advertising, we help businesses create a stronger foundation for attracting and converting potential customers.
+
+Our bilingual approach allows us to support both American business owners and Brazilian entrepreneurs building their businesses in the United States.
+
+Mission:
+
+To help local businesses improve their digital presence, connect with the right customers, and create sustainable growth opportunities.
+
+Vision:
+
+To become a trusted digital growth partner for local businesses seeking visibility, credibility, and customer acquisition opportunities.
+
+Values:
+
+- Transparency.
+- Professionalism.
+- Simplicity.
+- Strategic Thinking.
+- Continuous Improvement.
+- Client-Focused Solutions.
+
+Provide complete Brazilian Portuguese translations.
+
+GSP Agency serves businesses in the United States remotely.
+
+Do not claim the agency has a physical office, local employees, or a registered business address in the United States unless verified information is supplied.
+
+Do not invent addresses, telephone numbers, email addresses, or legal business information.
+
+## 23. FREE DIGITAL AUDIT — MAIN CONVERSION SECTION
+
+Create one of the strongest conversion sections on the entire website.
+
+The Free Digital Audit is the main entry offer for potential customers who are not yet ready to purchase a specific service.
+
+English headline:
+
+Discover What Is Holding Your Business Back Online.
+
+Portuguese headline:
+
+Descubra o que está impedindo seu negócio de crescer no ambiente digital.
+
+English description:
+
+Request your free digital audit and discover opportunities to improve your Google visibility, website performance, and customer acquisition strategy.
+
+Portuguese description:
+
+Solicite sua auditoria digital gratuita e descubra oportunidades para melhorar sua visibilidade no Google, fortalecer sua presença digital e atrair potenciais clientes.
+
+The audit includes:
+
+- Google Business Profile assessment.
+- Website evaluation.
+- Local visibility opportunities.
+- Competitor overview.
+- Advertising opportunities.
+- Personalized recommendations.
+
+English supporting message:
+
+No obligation. No commitment. Just clarity about your next growth opportunities.
+
+Portuguese supporting message:
+
+Sem obrigação. Sem compromisso. Descubra novas oportunidades de crescimento para sua empresa.
+
+Create a premium two-column layout.
+
+Left side:
+
+- Headline.
+- Description.
+- Audit benefits.
+- Primary CTA.
+
+Right side:
+
+Create an attractive Instagram conversation illustration featuring the official GSP Agency branding.
+
+Display the official Instagram username:
+
+@gsp.digitalagency
+
+Use an illustrative conversation preview with sample messages.
+
+Clearly identify it as an example if necessary.
+
+Do not create fake customer conversations, reviews, or testimonials.
+
+Primary CTA:
+
+Get My Free Digital Audit
+
+Portuguese:
+
+Solicitar minha auditoria gratuita
+
+Secondary CTA:
+
+Message Us on Instagram
+
+Portuguese:
+
+Fale conosco pelo Instagram
+
+Both buttons must redirect to:
+
+https://ig.me/m/gsp.digitalagency
+
+Include a secondary text link:
+
+Visit Our Instagram Profile
+
+Portuguese:
+
+Visite nosso perfil no Instagram
+
+Profile link:
+
+https://www.instagram.com/gsp.digitalagency/
+
+Do not create any contact form in this section.
+
+The entire Free Digital Audit request process must begin through Instagram Direct Messages.
+
+## 24. FLOATING INSTAGRAM DIRECT BUTTON
+
+Create a floating Instagram contact button visible throughout the entire website.
+
+Position:
+
+Bottom-right corner.
+
+Requirements:
+
+- Use a recognizable Instagram icon.
+- Use GSP Agency's navy and royal blue color palette.
+- Maintain a premium professional appearance.
+- Include subtle hover animations.
+- Make it easily accessible.
+- Ensure excellent usability on mobile.
+- Respect mobile safe areas.
+- Do not obstruct important page content.
+- Do not cover other interactive elements.
+- Do not open a fake chat widget.
+- Redirect directly to Instagram DM.
+
+English tooltip:
+
+Let's Talk on Instagram
+
+Portuguese tooltip:
+
+Vamos conversar pelo Instagram
+
+Destination:
+
+https://ig.me/m/gsp.digitalagency
+
+Include an accessible descriptive label for screen readers.
+
+Avoid excessive pulsating animations.
+
+## 25. FREQUENTLY ASKED QUESTIONS
+
+Create an accessible accordion FAQ section.
+
+English headline:
+
+Frequently Asked Questions
+
+Portuguese headline:
+
+Perguntas frequentes
+
+Include the following questions and accurate answers.
+
+### What is GSP Agency?
+
+GSP Agency is a local business growth agency specializing in Google Business Profile optimization, professional website creation, and paid advertising for businesses operating in the United States.
+
+### Do you work with businesses throughout the United States?
+
+Yes. Our digital services are designed for local businesses across the United States and can be delivered remotely.
+
+### Do you speak Portuguese?
+
+Yes. GSP Agency provides support in English and Brazilian Portuguese.
+
+### Can I purchase only one service?
+
+Yes. You can choose individual services, combined packages, or our complete GSP 360° solution.
+
+### What is included in GSP 360°?
+
+GSP 360° combines Google Business Profile optimization and management, professional website creation, hosting and maintenance, professional single-platform advertising management, and integrated performance reporting.
+
+### Is the advertising budget included in the monthly fee?
+
+No. Advertising budgets are paid separately by the client. Monthly advertising management fees cover the professional management and optimization of campaigns.
+
+### Is Google Business Profile free?
+
+Yes. Google Business Profile is a free Google service. GSP Agency charges for professional setup, optimization, strategy, and ongoing management.
+
+### Can you guarantee the first position on Google?
+
+No. Search visibility depends on several factors, including location, competition, relevance, and platform algorithms. Specific rankings cannot be guaranteed.
+
+### Do I own my website, domain, and advertising accounts?
+
+Clients retain ownership of their business assets according to the agreed service terms. GSP Agency receives the necessary access to perform the contracted services.
+
+### How long does it take to see results?
+
+Results vary depending on the business, industry, competition, advertising budget, existing digital presence, and other factors.
+
+### How can I request a Free Digital Audit?
+
+Simply send us a direct message on Instagram at @gsp.digitalagency. We will learn more about your business and discuss potential opportunities.
+
+### How can I contact GSP Agency?
+
+Our official initial communication channel is Instagram Direct Messages. Visit @gsp.digitalagency and send us a message.
+
+### What payment currency do you use?
+
+All service prices are presented in US dollars.
+
+Translate every question and answer into natural Brazilian Portuguese.
+
+Where appropriate, include clickable Instagram DM links inside the answers.
+
+## 26. FINAL CALL TO ACTION
+
+Create a visually impressive closing section with a dark navy background.
+
+English headline:
+
+Ready to Take Your Local Business to the Next Level?
+
+Portuguese headline:
+
+Pronto para levar seu negócio ao próximo nível?
+
+English supporting text:
+
+Build a stronger digital presence, improve your visibility, and start connecting with more potential customers.
+
+Portuguese supporting text:
+
+Construa uma presença digital mais forte, aumente sua visibilidade e comece a se conectar com mais potenciais clientes.
+
+Primary CTA:
+
+Get My Free Digital Audit
+
+Secondary CTA:
+
+Let's Talk on Instagram
+
+Both CTAs must redirect to:
+
+https://ig.me/m/gsp.digitalagency
+
+Display:
+
+@gsp.digitalagency
+
+Closing brand message:
+
+**Get Found. Build Trust. Grow.**
+
+Use strong typography, sophisticated blue accents, subtle growth illustrations, and a clean premium layout.
+
+## 27. FOOTER
+
+Create a professional dark navy footer with four columns.
+
+### Column 1 — Brand
+
+GSP Agency
+
+Local Business Growth Agency
+
+Get Found. Build Trust. Grow.
+
+Serving Local Businesses Across the United States.
+
+English & Portuguese Support.
+
+### Column 2 — Solutions
+
+- GSP Local
+- GSP Web
+- GSP Ads
+
+### Column 3 — Growth Plans
+
+- GSP Presence
+- GSP Reach
+- GSP Performance
+- GSP 360°
+
+### Column 4 — Company
+
+- About Us
+- Our Method
+- Frequently Asked Questions
+- Contact Us
+- Privacy Policy
+
+Instagram:
+
+@gsp.digitalagency
+
+Include two clearly differentiated Instagram links:
+
+Message Us:
+
+https://ig.me/m/gsp.digitalagency
+
+Follow Us on Instagram:
+
+https://www.instagram.com/gsp.digitalagency/
+
+Include:
+
+- Language switcher.
+- Instagram icon.
+- Dynamic copyright year.
+- Independent agency disclosure.
+
+Disclosure:
+
+GSP Agency is an independent digital marketing agency and is not affiliated with or endorsed by Google, Meta, or their respective subsidiaries.
+
+Provide complete Portuguese translations.
+
+Do not include unconfigured social media links.
+
+Do not include Facebook, LinkedIn, TikTok, YouTube, WhatsApp, telephone, or email links.
+
+Do not publish fictional legal information or incomplete legal policies. If a privacy policy requires additional verified information, make it a clearly identified pre-publication task rather than publishing invented details.
+
+## 28. CALL-TO-ACTION STRATEGY
+
+Use context-appropriate CTAs throughout the website.
+
+English CTAs:
+
+- Let's Talk
+- Get My Free Digital Audit
+- Message Us on Instagram
+- Contact Us
+- Get Started
+- Choose Your Plan
+- Choose GSP Presence
+- Choose GSP Reach
+- Choose GSP Performance
+- Start Growing with GSP 360°
+- Find the Right Strategy for My Business
+- Let's Grow Your Business
+
+Brazilian Portuguese CTAs:
+
+- Vamos conversar
+- Solicitar minha auditoria gratuita
+- Fale conosco pelo Instagram
+- Entre em contato
+- Comece agora
+- Escolha seu plano
+- Escolher GSP Presence
+- Escolher GSP Reach
+- Escolher GSP Performance
+- Comece a crescer com GSP 360°
+- Encontre a estratégia ideal para meu negócio
+- Vamos fazer seu negócio crescer
+
+Every commercial CTA must redirect to the same centralized destination:
+
+https://ig.me/m/gsp.digitalagency
+
+Informational CTAs such as Explore Our Solutions and View Our Plans may scroll internally to their corresponding sections.
+
+Follow Us on Instagram must open the official profile URL.
+
+Never create nonfunctional buttons.
+
+Use appropriate external-link security attributes.
+
+## 29. CONVERSION RATE OPTIMIZATION
+
+Apply modern conversion rate optimization principles.
+
+Requirements:
+
+- Strong primary CTA above the fold.
+- Clear explanation of the agency's services.
+- Benefits before technical specifications.
+- Transparent pricing.
+- Strong visual hierarchy.
+- Repeated strategic commercial CTAs.
+- Low-friction contact experience.
+- Premium presentation of GSP 360°.
+- Mobile-first design.
+- Simple navigation.
+- Clearly explained service differences.
+- Industry-specific relevance.
+- Consistent Instagram contact destination.
+- Clear identification of the Free Digital Audit.
+- Bilingual communication.
+- Accessible and readable typography.
+
+Do not use:
+
+- Fake urgency.
+- Fake testimonials.
+- Fake social proof.
+- Manipulative pop-ups.
+- False availability warnings.
+- Guaranteed marketing results.
+- Guaranteed customer acquisition claims.
+
+The visitor must understand that contacting GSP Agency is as simple as sending an Instagram direct message.
+
+## 30. SEO REQUIREMENTS
+
+Implement foundational technical and on-page SEO best practices.
+
+English SEO title:
+
+GSP Agency | Digital Marketing for Local Businesses in the USA
+
+English meta description:
+
+Grow your local business with Google Business Profile optimization, professional website design, and strategic paid advertising. English and Portuguese support across the United States.
+
+Portuguese SEO title:
+
+GSP Agency | Marketing Digital para Empresas nos Estados Unidos
+
+Portuguese meta description:
+
+Faça seu negócio crescer nos Estados Unidos com otimização do Google Business Profile, criação de sites profissionais e estratégias de tráfego pago.
+
+Primary keyword themes:
+
+- Digital marketing for local businesses.
+- Local business marketing agency.
+- Google Business Profile optimization.
+- Google Maps marketing.
+- Local SEO services.
+- Website design for small businesses.
+- Website design for contractors.
+- Google Ads for local businesses.
+- Paid advertising for service businesses.
+- Lead generation for local businesses.
+- Marketing for Brazilian businesses in the USA.
+- Bilingual digital marketing agency.
+- Digital marketing for home service businesses.
+
+Technical requirements:
+
+- Semantic HTML.
+- One primary H1 per language view.
+- Logical H2 and H3 hierarchy.
+- Descriptive image alt text.
+- Open Graph metadata.
+- Social sharing metadata.
+- Optimized page titles.
+- Mobile-friendly layouts.
+- Accurate language metadata.
+- Canonical URLs after the final domain is configured.
+- Sitemap configuration.
+- Robots.txt configuration.
+- Appropriate Organization structured data.
+- Accurate Service structured data where applicable.
+- Proper bilingual SEO architecture.
+
+If possible within the selected framework, implement separate indexable language URLs such as /en and /pt-br with appropriate hreflang tags.
+
+If separate language URLs are not supported, implement a reliable client-side language switcher without pretending both translations are independently indexed.
+
+Do not fabricate business addresses, customer reviews, ratings, company registration details, or Google Business Profile information.
+
+## 31. TECHNICAL REQUIREMENTS
+
+Build the website using a modern, maintainable architecture compatible with the Google AI Studio development environment.
+
+Preferred technologies:
+
+- React.
+- TypeScript.
+- Tailwind CSS or equivalent.
+- Lucide React icons.
+- Lightweight animation libraries only where necessary.
+
+Create reusable components:
+
+- Header
+- MobileNavigation
+- Hero
+- TrustStrip
+- ProblemCard
+- ServiceCard
+- GrowthMethod
+- PricingSection
+- PricingCard
+- ComboCard
+- GSP360Section
+- ComparisonTable
+- IndustryCard
+- BenefitCard
+- AboutSection
+- DigitalAuditSection
+- InstagramCTA
+- FloatingInstagramButton
+- FAQAccordion
+- LanguageSwitcher
+- Footer
+
+Create centralized configuration for:
+
+- Brand name.
+- Logo assets.
+- Brand colors.
+- Instagram username.
+- Instagram profile URL.
+- Instagram direct message URL.
+- Pricing.
+- Service features.
+- Product descriptions.
+- FAQ content.
+- English translations.
+- Portuguese translations.
+- SEO metadata.
+- Website domain.
+- Optional future analytics IDs.
+
+The Instagram contact destination must be stored as a centralized configuration value.
+
+Do not hardcode different Instagram URLs independently across components.
+
+This will allow the official contact link to be updated globally if necessary.
+
+Build the website mobile-first.
+
+Ensure excellent usability across:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Smartphones.
+
+Additional requirements:
+
+- Fast loading.
+- Optimized images.
+- Lazy loading for below-the-fold imagery.
+- Accessible navigation.
+- Keyboard accessibility.
+- Strong color contrast.
+- Visible focus indicators.
+- Reduced-motion support.
+- Responsive typography.
+- No horizontal overflow.
+- No broken images.
+- No broken links.
+- No nonfunctional buttons.
+- No unnecessary dependencies.
+- No exposed API keys.
+- No unnecessary backend.
+- No unnecessary databases.
+- No authentication system.
+- No unnecessary AI integration.
+
+Because Instagram is the sole initial communication channel, this website does not require a database, contact form backend, CRM integration, or server-side lead processing.
+
+Keep the technical architecture simple, lightweight, maintainable, and easy to deploy.
+
+## 32. ANALYTICS AND CONVERSION TRACKING
+
+Prepare the website for future integrations with:
+
+- Google Analytics 4.
+- Google Tag Manager.
+- Google Ads Conversion Tracking.
+- Meta Pixel.
+
+Create configurable event hooks for:
+
+- Instagram DM Click.
+- Instagram Profile Click.
+- Free Digital Audit Click.
+- Pricing Plan Selected.
+- Service CTA Click.
+- GSP 360° CTA Click.
+- Floating Instagram Button Click.
+- Language Changed.
+
+Suggested event metadata:
+
+- Selected service.
+- Selected plan.
+- CTA text.
+- CTA location.
+- Selected language.
+- Page section.
+
+Do not install active tracking using invented analytics IDs.
+
+Keep analytics disabled until valid configuration and appropriate privacy and consent requirements are implemented.
+
+Important:
+
+An Instagram DM link click is a contact-intent event.
+
+It must not be classified as a confirmed lead, completed conversation, or completed sale.
+
+Do not fabricate tracking results.
+
+## 33. PERFORMANCE AND ACCESSIBILITY
+
+Optimize the website for excellent performance and accessibility.
+
+Requirements:
+
+- Minimize unnecessary JavaScript.
+- Optimize image formats and file sizes.
+- Avoid layout shifts.
+- Prioritize above-the-fold content.
+- Use responsive image loading.
+- Avoid excessive animations.
+- Respect prefers-reduced-motion settings.
+- Use accessible buttons and links.
+- Use semantic landmarks.
+- Ensure FAQ accordions are keyboard accessible.
+- Ensure pricing tabs are keyboard accessible.
+- Ensure the language switcher is accessible.
+- Use descriptive link labels.
+- Maintain sufficient text contrast.
+- Ensure floating elements do not block content.
+
+Aim for strong Lighthouse performance, accessibility, SEO, and best-practices scores.
+
+Do not claim specific performance scores unless they have actually been tested.
+
+## 34. CENTRALIZED BUSINESS INFORMATION
+
+Use the following official information throughout the website:
+
+Brand:
+
+GSP Agency
+
+Positioning:
+
+Local Business Growth Agency
+
+Tagline:
+
+Get Found. Build Trust. Grow.
+
+Instagram username:
+
+@gsp.digitalagency
+
+Instagram profile:
+
+https://www.instagram.com/gsp.digitalagency/
+
+Instagram Direct:
+
+https://ig.me/m/gsp.digitalagency
+
+Target market:
+
+United States
+
+Languages:
+
+English and Brazilian Portuguese
+
+Core services:
+
+- GSP Local
+- GSP Web
+- GSP Ads
+
+Combined solutions:
+
+- GSP Presence
+- GSP Reach
+- GSP Performance
+
+Flagship solution:
+
+GSP 360°
+
+Main entry offer:
+
+Free Digital Audit
+
+Exclusive initial contact channel:
+
+Instagram Direct Messages
+
+Do not invent additional contact information.
+
+## 35. FINAL QUALITY ASSURANCE
+
+Before completing the project, review and test the entire website.
+
+Verify:
+
+- Every navigation link works.
+- Every commercial CTA redirects to the official Instagram DM URL.
+- Every Instagram profile link opens the correct profile.
+- The floating Instagram button works.
+- The official Instagram username is correct.
+- English is the default language.
+- Portuguese translations are complete.
+- Language preferences are preserved.
+- All service names are correct.
+- All pricing information is accurate.
+- One-time setup fees and monthly fees are clearly distinguished.
+- Advertising budget disclaimers are visible.
+- GSP 360° is the flagship product.
+- The first-year savings calculation is accurate.
+- The Free Digital Audit is the main conversion offer.
+- Pricing tabs work.
+- FAQ accordions work.
+- Mobile navigation works.
+- The website is fully responsive.
+- Accessibility requirements are implemented.
+- There are no broken links.
+- There are no missing images.
+- There is no placeholder lorem ipsum.
+- There are no fabricated testimonials.
+- There are no fabricated certifications.
+- There are no invented contact details.
+- There are no contact forms.
+- There are no WhatsApp buttons.
+- There are no telephone buttons.
+- There are no email contact buttons.
+- There are no calendar scheduling integrations.
+- There are no unnecessary databases or backend services.
+- Analytics remain disabled until valid configuration is provided.
+
+Do not state that external Instagram messaging has been successfully verified unless an actual external-link test has been performed.
+
+Identify any final configuration requirements before publication, including the official domain, logo assets, privacy information, and analytics configuration.
+
+## 36. FINAL IMPLEMENTATION INSTRUCTION
+
+Build the actual website now.
+
+Do not respond with a conceptual explanation, wireframe, or implementation plan alone.
+
+Create the complete functional website directly within the Google AI Studio project environment.
+
+If an existing GSP Agency website is already present, preserve its best visual elements and refactor it according to this complete master specification.
+
+The final website must be:
+
+- Premium.
+- Modern.
+- International.
+- Professional.
+- Bilingual.
+- Fully responsive.
+- Fast.
+- Accessible.
+- Conversion-focused.
+- SEO-friendly.
+- Easy to maintain.
+- Visually impressive.
+- Commercially effective.
+
+Prioritize simplicity over unnecessary technical complexity.
+
+Make GSP 360° the flagship commercial solution.
+
+Make the Free Digital Audit the primary entry offer.
+
+Make Instagram Direct Messages the exclusive initial contact channel.
+
+Ensure all commercial communication converges to:
+
+https://ig.me/m/gsp.digitalagency
+
+The final brand experience must consistently communicate:
+
+**GSP AGENCY**
+
+**Local Business Growth Agency**
+
+**Get Found. Build Trust. Grow.**
+
+**One Agency. Three Solutions. Complete Growth.**
+
+**One Brand. One Contact Channel. One Conversation.**
+
+Implement the complete project now.
